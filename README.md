@@ -33,6 +33,8 @@ Build training workflows in a visual canvas, bring your own robot assets, run ex
 
 Less boilerplate. More experiments.
 
+<img width="2560" height="1440" alt="composite" src="https://github.com/user-attachments/assets/2916e4a3-55f2-4918-9fcd-b5e8039763fa" />
+
 ## What's inside
 
 | Component | Description |
@@ -44,6 +46,8 @@ Less boilerplate. More experiments.
 | Robot Assets | Humanoids, quadrupeds and custom robot models |
 | Training | Cloud and local GPU training |
 | Policy Export | Export trained policies for further experiments |
+
+<img width="800" height="450" alt="torture dance" src="https://github.com/user-attachments/assets/214c068d-359e-45c3-932f-7870df86e7ec" />
 
 ## How it fits together
 
